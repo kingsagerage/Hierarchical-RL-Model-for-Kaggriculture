@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing, linting, and type-checking caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Training runs, checkpoints, and submission bundles
+runs/
+checkpoints/
+champions/
+*.pt
+*.pth
+submission.tar.gz
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

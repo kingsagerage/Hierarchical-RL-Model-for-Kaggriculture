@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kaggriculture-rl"
+version = "0.2.0"
+description = "Hierarchical reinforcement-learning agent for the 30-day Kaggriculture environment."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.1",
+]
+
+[project.optional-dependencies]
+env = [
+    "kaggle-environments>=1.14",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "mypy>=1.10",
+]
+
+[project.scripts]
+kaggriculture-rl = "kaggriculture_rl.cli:main"
+kaggriculture-train = "kaggriculture_rl.cli:train_entrypoint"
+kaggriculture-eval = "kaggriculture_rl.cli:eval_entrypoint"
+kaggriculture-inspect = "kaggriculture_rl.cli:inspect_entrypoint"
+kaggriculture-export = "kaggriculture_rl.cli:export_entrypoint"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+kaggriculture_rl = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "W"]
+ignore = ["B008"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = ["kaggle_environments"]
+ignore_missing_imports = true
