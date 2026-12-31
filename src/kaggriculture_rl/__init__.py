@@ -106,7 +106,10 @@ from kaggriculture_rl.training import (
     train_worker,
 )
 
+__version__ = "0.2.0"
+
 __all__ = [
+    "__version__",
     "BOARD_SIZE",
     "CROPS",
     "CROP_SPECS",
