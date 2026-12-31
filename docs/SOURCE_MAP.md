@@ -23,6 +23,7 @@ This document maps architectural concepts and technical diagrams to the modular 
 | Automated Kaggle `submission.tar.gz` archive builder | [`src/kaggriculture_rl/submission.py`](../src/kaggriculture_rl/submission.py) |
 | CLI (`train`, `eval`, `inspect`, `export`) | [`src/kaggriculture_rl/cli.py`](../src/kaggriculture_rl/cli.py) |
 | Experimentation notebook (Colab `30day_expansion_v2`) | [`notebooks/Kaggriculture_30day_expansion.ipynb`](../notebooks/Kaggriculture_30day_expansion.ipynb) |
+| GitHub Linguist language-stat overrides (excludes `.ipynb`) | [`.gitattributes`](../.gitattributes) |
 
 ## Checkpoint compatibility
 

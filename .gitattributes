@@ -1,3 +1,5 @@
 # Exclude Jupyter notebooks from GitHub Linguist language statistics
 # so the repository is categorized by its Python package source.
+*.ipynb linguist-documentation
 *.ipynb linguist-detectable=false
+notebooks/** linguist-documentation
